@@ -90,7 +90,7 @@
     <div class="canvas" id="canvas">
 
       <!-- Video -->
-      <video src="assets/protean/protean1.mp4" autoplay muted playsinline controls loop></video>
+      <video src="assets/protean/screensaver.mp4" autoplay muted playsinline controls loop></video>
 
       <!-- Back button -->
       <button class="back-btn" id="backBtn">
@@ -122,7 +122,7 @@
       $('#backBtn').on('click touchend', function(e){
         e.preventDefault();
         $('#canvas').removeClass('slide-in').addClass('slide-out');
-        setTimeout(function(){ window.location.href = 'protean.html'; }, 600);
+        setTimeout(function(){ window.location.href = 'homepage.html'; }, 600);
       });
 
       // Home nav
